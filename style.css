@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: burlywood;
+    font-family: Arial, sans-serif;
+    padding: 1rem;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    min-height: 45vh;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+form {
+    margin: 2rem 0 1rem 0;
+}
+
+form select,
+form button,
+form input {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 0.75rem;
+    font-size: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+form input {
+    border: 1px solid gray;
+    height: 3rem;
+    padding-left: 0.5rem;
+}
+
+.dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.dropdown i {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+.select-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+    border-radius: 0.75rem;
+    border: 1px solid gray;
+    padding: 0.3rem;
+}
+
+.select-container img {
+    max-width: 2rem;
+    margin-right: 0.5rem;
+}
+
+.select-container select {
+    font-size: 1rem;
+    width: auto;
+    background-color: transparent;
+}
+
+#msg {
+    margin: 2rem 0;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+form button {
+    height: 3rem;
+    background-color: rgb(73, 67, 67);
+    color: beige;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+form button:hover {
+    background-color: rgb(50, 45, 45);
+}
+
+form button:active {
+    transform: scale(0.97);
+    background-color: rgb(30, 27, 27);
+}
+
+/* Responsive tweaks */
+@media (max-width: 500px) {
+    .container {
+        padding: 1.5rem 1rem;
+    }
+
+    .dropdown {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .select-container {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .select-container select {
+        width: 100%;
+    }
+}
